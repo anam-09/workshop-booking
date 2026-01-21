@@ -16,7 +16,9 @@ export default function BookingSummary({
       <button
         className="confirm"
         disabled={!isValid}
-        onClick={onConfirm}
+        onClick={() => {
+    alert("🎉 Booking Confirmed!");
+        }}
       >
         Confirm Booking
       </button>
